@@ -13,6 +13,11 @@ h1 {color: rgb(0, 0, 0);
 
 }
 
+h3 {color: rgb(0, 0, 0);
+    text-align: left;
+
+}
+
 .container {
     width: 100%;
     display: flex;
@@ -26,8 +31,8 @@ h1 {color: rgb(0, 0, 0);
 }
 
 #carouselauto {
-    width: 75%;
-    height: auto;
+    width: 66%;
+    height: 25%;
     margin: 0 auto;
 }
 
@@ -38,7 +43,15 @@ h1 {color: rgb(0, 0, 0);
 }
 
 .accordion {
-    width: 75%;
+    width: 66%;
     margin: 0 auto;
     text-align: left;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1;
+    width: 50%;
+    flex-wrap: wrap;
+    justify-content: left;
 }
