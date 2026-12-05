@@ -1,5 +1,6 @@
 body {background-color: rgb(236, 255, 228);
-   margin-bottom: 50px;
+    margin-bottom: 50px;
+    min-height: 100vh;
     
 }
 
@@ -36,9 +37,11 @@ h3 {color: rgb(0, 0, 0);
     margin: 0 auto;
 }
 
-#footer {
-    position: fixed;
+footer {
+    position: sticky;
+    top: 100%;
     bottom: 0;
+    margin-top: 50px;
     margin-bottom: 0;
 }
 
@@ -48,7 +51,7 @@ h3 {color: rgb(0, 0, 0);
     text-align: left;
 }
 
-.row {
+.contact_row {
     display: grid;
     grid-template-columns: 1;
     width: 50%;
